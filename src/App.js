@@ -5,6 +5,7 @@ import About from './components/About.js';
 import UsaRadioAll from './components/UsaRadioAll.js';
 import AmarEnglishBuddy from './components/AmarEnglishBuddy.js';
 import EnglishHindiDictionary from './components/EnglishHindiDictionary.js';
+import E2bDictionaryPrivacyTerms from './components/E2bDictionaryPrivacyTerms.js';
 
 class App extends Component {
   render() {
@@ -19,6 +20,7 @@ class App extends Component {
             <Route path="/privacy-policy-usa-radio-all/" component={UsaRadioAll} />
             <Route path="/amar-english-buddy/" component={AmarEnglishBuddy} />
             <Route path="/english-hindi-dictionary/" component={EnglishHindiDictionary} />
+            <Route path="/e2b_dictionary_privacy_terms/" component={E2bDictionaryPrivacyTerms} />
             <Route path="/about/" component={About} />
           </header>
         </div>
