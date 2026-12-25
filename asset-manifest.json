@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/reactice/static/css/main.ad473dbd.css",
-    "main.js": "/reactice/static/js/main.58b71533.js",
+    "main.js": "/reactice/static/js/main.4e877e23.js",
     "index.html": "/reactice/index.html",
     "main.ad473dbd.css.map": "/reactice/static/css/main.ad473dbd.css.map",
-    "main.58b71533.js.map": "/reactice/static/js/main.58b71533.js.map"
+    "main.4e877e23.js.map": "/reactice/static/js/main.4e877e23.js.map"
   },
   "entrypoints": [
     "static/css/main.ad473dbd.css",
-    "static/js/main.58b71533.js"
+    "static/js/main.4e877e23.js"
   ]
 }
